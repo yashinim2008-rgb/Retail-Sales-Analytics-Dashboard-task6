@@ -1,53 +1,37 @@
-# Interactive Retail Sales Dashboard
-
-**Project Type:** Data Analytics – Interactive Dashboard Development  
-**Author:** Yashini M
+# Retail Sales Interactive Dashboard
 
 ## Project Overview
+An interactive dashboard developed using Python and Streamlit to analyze retail sales data and present useful business insights.
 
-This project focuses on developing an interactive dashboard to analyze retail sales data and surface practical business insights—such as revenue drivers, seasonality, and regional performance.
-
-## Objectives
-
-- Analyze overall retail sales performance.
-- Understand monthly sales trends.
-- Identify top-selling products.
-- Compare sales across product categories.
-- Analyze regional sales performance.
+## Features
+- Total sales KPI
+- Total orders
+- Total customers
+- Average order value
+- Monthly sales trends
+- Sales by product category
+- Gender-wise sales distribution
+- Interactive category and date filters
+- Filtered sales data table
 
 ## Technologies Used
-
-- **Python**
-- **Streamlit** (interactive web app)
-- **Pandas** (data manipulation)
-- **Plotly** (interactive visualizations)
-- **CSV Dataset**
-
-## Dashboard Features
-
-- **Interactive Filters:** Slice sales data dynamically across dimensions.
-- **Total Sales Overview:** High-level KPI summary of retail performance.
-- **Monthly Sales Trend:** Track revenue movement over time.
-- **Sales by Product Category:** Compare category-level contributions.
-- **Top-Selling Products:** Highlight leading items.
-- **Regional Sales Analysis:** Evaluate performance across regions.
+- Python
+- Streamlit
+- Pandas
+- Plotly
 
 ## Dataset
+Retail sales dataset containing transaction details, customer information, product categories, quantities, dates, and sales amounts.
 
-- **File:** `retail-sales-dataset.csv`
+## Installation
 
-## How to Run
+Install the required libraries:
 
-1. Clone this repository:
-   ```bash
-   git clone <your-repository-url>
-   cd <your-repository-folder>
-   ```
-2. Install the required libraries:
-   ```bash
-   pip install -r requirements.txt
-   ```
-3. Run the dashboard:
-   ```bash
-   streamlit run app.py
-   ```
+    pip install -r requirements.txt
+
+## Run the Dashboard
+
+    streamlit run app.py
+
+## Project Outcome
+The dashboard helps users explore retail sales performance, identify trends, and understand category-wise sales patterns.
